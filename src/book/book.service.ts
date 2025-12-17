@@ -24,10 +24,7 @@ export class BookService {
     return `This action removes a #${id} book`;
   }
 
-  async incrementLikes(id: string) {
-    const book = await this.findOne(id);
-    book.likeCount += 1;
-    return this.bookRepository.save(book);
+  
 }
 
-}
+

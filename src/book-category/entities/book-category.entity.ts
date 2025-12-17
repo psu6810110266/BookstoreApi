@@ -8,20 +8,8 @@ export class BookCategory {
   @Column()
   name: string;
 
-  @Column()
-  author: string;
-
-  @Column('decimal', { precision: 10, scale: 2 })
-  price: number;
-
   @Column({ nullable: true })
   description: string;
-
-  @Column({ default: 0 })
-  likeCount: number;
-
-  @ManyToOne(() => BookCategory, (category) => category.id)
-  category: BookCategory;
 
   @CreateDateColumn()
   createdAt: Date;
