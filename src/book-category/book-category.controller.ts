@@ -31,4 +31,10 @@ export class BookCategoryController {
   remove(@Param('id') id: string) {
     return this.bookCategoryService.remove(id);
   }
+
+  @Patch(':id/like')
+async likeBook(@Param('id') id: string) {
+  return this.bookService.incrementLikes(id);
+}
+
 }
